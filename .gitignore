@@ -1,0 +1,12 @@
+# Archivos compilados y de depuración
+[Bb]in/
+[Oo]bj/
+
+# Archivos de configuración de usuario de Visual Studio
+.vs/
+*.suo
+*.user
+
+# Archivos de Resharper (si lo usas)
+_ReSharper*/
+*.resharper
